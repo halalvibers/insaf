@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Help Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/help.css" />
+</head>
+<body>
+  <!-- Sticky Top Navy Header -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="42" height="46" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="help-nav-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="help-nav-gold" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <g clip-path="url(#help-nav-clip)">
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#help-nav-gold)" />
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" opacity="0.92" />
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              opacity="0.9"
+            />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Insaf <span class="brand-ar">إنصاف</span></div>
+          <div class="brand-tagline" data-i18n="tagline">Justice. Fairness. Impartiality.</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/>
+          </svg>
+          <span data-i18n="navHome">Home</span>
+        </a>
+        <span class="nav-sep">|</span>
+        <a href="about.html" class="nav-link" data-i18n="navAbout">About</a>
+        <span class="nav-sep">|</span>
+        <a href="help.html" class="nav-link active" data-i18n="navHelp">Help</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-pill" role="group" aria-label="Language switcher">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+        </div>
+
+        <a href="#signin" class="signin-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+          </svg>
+          <span data-i18n="signIn">Sign In</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="help-page">
+    <!-- Hero Banner -->
+    <section class="help-hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="images/help-banner.png" alt="" class="hero-banner-img" />
+        <div class="hero-wash"></div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title" data-i18n="heroTitle">Help Center</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">We&rsquo;re here to assist you</p>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Find quick answers, get guidance, or contact our support team for any questions about Insaf.
+        </p>
+
+        <form class="search-bar" id="help-search-form" role="search">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"/>
+          </svg>
+          <input
+            type="search"
+            id="help-search-input"
+            class="search-input"
+            placeholder="Search for help... (e.g. emergency, location, report)"
+            data-i18n-placeholder="searchPlaceholder"
+            aria-label="Search for help"
+          />
+          <button type="submit" class="search-btn" data-i18n="searchBtn">Search</button>
+        </form>
+
+        <div id="search-feedback" class="search-feedback" role="status" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <!-- 3x2 Topic Cards -->
+    <section class="topics-grid" aria-label="Help topics">
+      <a href="victim.html" class="topic-card" data-keywords="location permissions gps map share enable">
+        <div class="topic-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#1d4ed8">
+            <path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/>
+          </svg>
+        </div>
+        <div class="topic-copy">
+          <h2 data-i18n="topic1Title">Location &amp; Permissions</h2>
+          <p data-i18n="topic1Desc">Learn how to share your location and enable location access.</p>
+        </div>
+        <span class="topic-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a href="tel:999" class="topic-card" data-keywords="emergency 999 ambulance police urgent assistance">
+        <div class="topic-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#dc2626">
+            <path d="M12 3a7 7 0 0 0-7 7v5H3v2h18v-2h-2v-5a7 7 0 0 0-7-7zm0 2a5 5 0 0 1 5 5v5H7v-5a5 5 0 0 1 5-5z"/>
+          </svg>
+        </div>
+        <div class="topic-copy">
+          <h2 data-i18n="topic2Title">Emergency Assistance</h2>
+          <p data-i18n="topic2Desc">Get immediate help and learn about emergency numbers.</p>
+        </div>
+        <span class="topic-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a href="index.html" class="topic-card" data-keywords="accident reporting driver victim witness evidence">
+        <div class="topic-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#0f3b7d">
+            <path d="M18.9 6c-.2-.6-.8-1-1.4-1h-11c-.6 0-1.2.4-1.4 1L3 12v8c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-1h12v1c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-8l-2.1-6zM6.5 16c-.8 0-1.5-.7-1.5-1.5S5.7 13 6.5 13s1.5.7 1.5 1.5S7.3 16 6.5 16zm11 0c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+          </svg>
+        </div>
+        <div class="topic-copy">
+          <h2 data-i18n="topic3Title">Accident Reporting</h2>
+          <p data-i18n="topic3Desc">Step-by-step guide to report an accident.</p>
+        </div>
+        <span class="topic-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a href="about.html" class="topic-card" data-keywords="account privacy data security settings">
+        <div class="topic-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#0f3b7d">
+            <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z"/>
+          </svg>
+        </div>
+        <div class="topic-copy">
+          <h2 data-i18n="topic4Title">Account &amp; Privacy</h2>
+          <p data-i18n="topic4Desc">Manage your account, data and security settings.</p>
+        </div>
+        <span class="topic-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a href="faq.html" class="topic-card" data-keywords="faqs questions answers insurance ai">
+        <div class="topic-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#1d4ed8">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 15h-2v-2h2zm2.1-7.8-.9.9A3.5 3.5 0 0 0 13 13h-2v-.5a4 4 0 0 1 1.2-2.8l1.2-1.2A1.7 1.7 0 0 0 12 6a1.7 1.7 0 0 0-1.7 1.7H8.5A3.5 3.5 0 0 1 12 4.2a3.5 3.5 0 0 1 3.5 3.5 2.8 2.8 0 0 1-.4 1.5z"/>
+          </svg>
+        </div>
+        <div class="topic-copy">
+          <h2 data-i18n="topic5Title">FAQs</h2>
+          <p data-i18n="topic5Desc">Find answers to common questions.</p>
+        </div>
+        <span class="topic-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a href="contact.html" class="topic-card" data-keywords="contact support team assistance call">
+        <div class="topic-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="#0f3b7d">
+            <path d="M12 3a9 9 0 0 0-9 9v7c0 1.1.9 2 2 2h3v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h3c1.1 0 2-.9 2-2v-7a9 9 0 0 0-9-9z"/>
+          </svg>
+        </div>
+        <div class="topic-copy">
+          <h2 data-i18n="topic6Title">Contact Support</h2>
+          <p data-i18n="topic6Desc">Reach our support team for personal assistance.</p>
+        </div>
+        <span class="topic-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </section>
+
+    <!-- Bottom Urgent Help / Safety Strip -->
+    <footer class="urgent-strip" id="contact-support">
+      <div class="urgent-item">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0f3b7d" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5"/>
+          <path d="M2.5 12h19"/>
+          <path d="M12 2.5a14.5 14.5 0 0 1 3.8 9.5 14.5 14.5 0 0 1-3.8 9.5 14.5 14.5 0 0 1-3.8-9.5 14.5 14.5 0 0 1 3.8-9.5z"/>
+        </svg>
+        <div>
+          <div class="urgent-title" data-i18n="urgentTitle">Need urgent help?</div>
+          <div class="urgent-sub" data-i18n="urgentSub">If you are in immediate danger or need emergency assistance, please contact your local emergency services.</div>
+        </div>
+      </div>
+
+      <span class="urgent-divider" aria-hidden="true"></span>
+
+      <div class="urgent-item">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="#0f3b7d" aria-hidden="true">
+          <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z"/>
+        </svg>
+        <div>
+          <div class="urgent-title" data-i18n="safetyTitle">Your Safety Comes First</div>
+          <div class="urgent-sub" data-i18n="safetySub">Insaf is always here to support you.</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/help.js"></script>
+</body>
+</html>

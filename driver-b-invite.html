@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Driver B Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/driver-b-invite.css" />
+  <script src="js/driver-b-invite.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">INSAF</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-sub">Road Accident Assistance</span>
+      </a>
+
+<nav
+  class="insaf-top-nav"
+  aria-label="Primary navigation"
+  data-insaf-nav
+  style="display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#ffffff;"
+>
+  <a href="index.html" data-nav-link="home" style="color:#ffffff;text-decoration:none;font-weight:600;">Home</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="about.html" data-nav-link="about" style="color:#ffffff;text-decoration:none;font-weight:600;">About</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="help.html" data-nav-link="help" style="color:#ffffff;text-decoration:none;font-weight:600;">Help</a>
+</nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="driver-b-page">
+    <aside class="case-sidebar">
+      <div class="badge">Join Existing Accident Case</div>
+      <h1>Driver B Portal</h1>
+      <p>You are the other driver. Please submit your own account of the incident.</p>
+      <div class="case-box">
+        <small>Linked Case ID</small>
+        <strong id="driver-b-case-id">INSAF-2026-DEMO</strong>
+        <span id="invite-status-text">✓ Invitation Valid</span>
+      </div>
+    </aside>
+
+    <form id="driver-b-form" class="driver-b-form" novalidate>
+      <!-- 1. Driver Information -->
+      <section class="panel-card">
+        <h2>1. Driver Information</h2>
+        <div class="field-group">
+          <label for="b-full-name">Full Name <span class="req">*</span></label>
+          <input id="b-full-name" name="fullName" type="text" placeholder="Enter your full name" required />
+        </div>
+
+        <div class="field-group">
+          <label for="b-phone-number">Phone Number <span class="req">*</span></label>
+          <div class="phone-row">
+            <select id="b-country-code" name="countryCode" aria-label="Country calling code">
+              <option value="+971" selected>🇦🇪 +971</option>
+              <option value="+250">🇷🇼 +250</option>
+              <option value="+966">🇸🇦 +966</option>
+              <option value="+974">🇶🇦 +974</option>
+              <option value="+20">🇪🇬 +20</option>
+            </select>
+            <input id="b-phone-number" name="phoneNumber" type="tel" placeholder="Enter phone number" required />
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Vehicle Information -->
+      <section class="panel-card">
+        <h2>2. Vehicle Information</h2>
+        <div class="field-group">
+          <label for="b-plate-number">Vehicle Registration <span class="req">*</span></label>
+          <input id="b-plate-number" name="plateNumber" type="text" placeholder="e.g., KGL 9890" required />
+        </div>
+
+        <div class="field-group">
+          <label for="b-insurance-provider">Insurance Provider <span class="req">*</span></label>
+          <select id="b-insurance-provider" name="insuranceProvider" required>
+            <option value="">Select Provider</option>
+            <option value="Emirates Insurance">Emirates Insurance</option>
+            <option value="Oman Insurance (Sukoon)">Oman Insurance (Sukoon)</option>
+            <option value="Abu Dhabi National Insurance (ADNIC)">ADNIC</option>
+            <option value="AXA / Gig Gulf">Gig Gulf</option>
+            <option value="Prime Insurance (Rwanda)">Prime Insurance</option>
+            <option value="SANLAM Rwanda">Sanlam</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="b-policy-number">Insurance Policy (Optional)</label>
+          <input id="b-policy-number" name="policyNumber" type="text" placeholder="e.g., INS-2026-888" />
+        </div>
+      </section>
+
+      <!-- 3. Your Account of the Incident -->
+      <section class="panel-card">
+        <div class="section-head">
+          <h2>3. Your Account of the Incident <span class="req">*</span></h2>
+          <button type="button" id="b-voice-btn" class="btn-voice">
+            <span id="b-voice-label">Speak Now</span>
+          </button>
+        </div>
+        <textarea
+          id="b-statement-input"
+          name="statement"
+          rows="4"
+          maxlength="1000"
+          placeholder="Describe what happened from your perspective or tap Speak Now..."
+          required
+        ></textarea>
+        <div class="meta-row">
+          <span id="b-voice-status" class="voice-status" role="status" aria-live="polite"></span>
+          <span id="b-char-count">0 / 1000</span>
+        </div>
+      </section>
+
+      <!-- 4. Your Evidence (Optional) -->
+      <section class="panel-card">
+        <h2>4. Your Evidence (Optional)</h2>
+        <div class="evidence-actions">
+          <label class="btn-upload">
+            Click to upload photos or videos
+            <input id="b-evidence-files" type="file" accept="image/*,video/*" multiple hidden />
+          </label>
+          <span id="b-evidence-count">0 attached</span>
+        </div>
+      </section>
+
+      <div id="b-form-error" class="form-error" role="alert" aria-live="polite" hidden></div>
+
+      <div class="form-actions">
+        <button type="submit" id="b-submit-btn" class="btn-primary">Submit Driver B Account</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

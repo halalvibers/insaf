@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Contact Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+  <!-- Sticky Top Navy Header -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="42" height="46" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="contact-nav-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="contact-nav-gold" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <g clip-path="url(#contact-nav-clip)">
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#contact-nav-gold)" />
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" opacity="0.92" />
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              opacity="0.9"
+            />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Insaf <span class="brand-ar">إنصاف</span></div>
+          <div class="brand-tagline" data-i18n="tagline">Justice. Fairness. Impartiality.</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/>
+          </svg>
+          <span data-i18n="navHome">Home</span>
+        </a>
+        <span class="nav-sep">|</span>
+        <a href="about.html" class="nav-link" data-i18n="navAbout">About</a>
+        <span class="nav-sep">|</span>
+        <a href="help.html" class="nav-link active" data-i18n="navHelp">Help</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-pill" role="group" aria-label="Language switcher">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+        </div>
+
+        <a href="#signin" class="signin-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+          </svg>
+          <span data-i18n="signIn">Sign In</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="contact-page">
+    <!-- Hero Section -->
+    <section class="contact-hero">
+      <a href="help.html" class="back-link" data-i18n="backToHelp">&larr; Back to Help Center</a>
+      <h1 class="hero-title" data-i18n="heroTitle">Contact Support</h1>
+      <p class="hero-desc" data-i18n="heroDesc">
+        We&rsquo;re here to help. Reach out to our support team for any questions, issues or feedback about Insaf.
+      </p>
+    </section>
+
+    <!-- Emergency Warning Banner -->
+    <section class="emergency-alert" role="alert">
+      <div class="alert-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/>
+          <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+      </div>
+      <div class="alert-copy">
+        <strong data-i18n="emergencyHeading">Important</strong>
+        <p data-i18n="emergencyText">
+          Insaf Support is not an emergency service. Anyone needing immediate assistance should contact their local emergency services directly.
+        </p>
+      </div>
+      <a href="tel:999" class="alert-call-btn" data-i18n="callEmergency">Call 999</a>
+    </section>
+
+    <!-- Main 2-Column Content -->
+    <div class="contact-grid">
+      <!-- Left: Send us a message form -->
+      <section class="card form-card" aria-labelledby="form-heading">
+        <h2 id="form-heading" data-i18n="formTitle">Send us a message</h2>
+
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName" data-i18n="labelName">Full Name</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+                data-i18n-placeholder="placeholderName"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" data-i18n="labelEmail">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="issueType" data-i18n="labelIssue">Type of Issue</label>
+              <select id="issueType" name="issueType" required>
+                <option value="" disabled selected data-i18n="selectIssue">Select an issue category...</option>
+                <option value="technical" data-i18n="catTechnical">Technical Problem</option>
+                <option value="reporting" data-i18n="catReporting">Accident Reporting</option>
+                <option value="location" data-i18n="catLocation">Location &amp; Permissions</option>
+                <option value="account" data-i18n="catAccount">Account Problems</option>
+                <option value="evidence" data-i18n="catEvidence">Evidence Upload</option>
+                <option value="insurance" data-i18n="catInsurance">Insurance Coordination</option>
+                <option value="other" data-i18n="catOther">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="caseRef">
+                <span data-i18n="labelCase">Case Reference</span>
+                <span class="optional-tag" data-i18n="optionalTag">(optional)</span>
+              </label>
+              <input
+                type="text"
+                id="caseRef"
+                name="caseRef"
+                placeholder="e.g. INS-2026-00123"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-i18n="labelMessage">Your Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Describe how our support team can help you..."
+              data-i18n-placeholder="placeholderMessage"
+              required
+            ></textarea>
+          </div>
+
+          <div class="privacy-notice">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z"/>
+            </svg>
+            <p data-i18n="privacyText">
+              Personal information submitted through this support form will be handled securely and used only to review and respond to your request.
+            </p>
+          </div>
+
+          <button type="submit" class="submit-btn" data-i18n="sendBtn">Send Message</button>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </section>
+
+      <!-- Right: Other ways to reach us -->
+      <aside class="side-column">
+        <section class="card info-card" aria-labelledby="reach-heading">
+          <h2 id="reach-heading" data-i18n="reachTitle">Other ways to reach us</h2>
+
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="emailTitle">Official Support Email</h3>
+              <a href="mailto:support@insaf.ai" class="info-link">support@insaf.ai</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="responseTitle">Response Time</h3>
+              <p data-i18n="responseText">We aim to respond as quickly as possible. Official support response-time targets will be posted here once established.</p>
+            </div>
+          </div>
+
+          <div class="info-divider"></div>
+
+          <h3 class="quick-links-heading" data-i18n="quickLinksTitle">Self-Service Resources</h3>
+          <div class="quick-links">
+            <a href="help.html" class="quick-link-btn">
+              <span data-i18n="linkHelpCenter">Help Center</span>
+              <span class="ql-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="faq.html" class="quick-link-btn">
+              <span data-i18n="linkFaqs">Frequently Asked Questions</span>
+              <span class="ql-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- Closing Section -->
+    <footer class="closing-banner">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#0f3b7d" aria-hidden="true">
+        <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z"/>
+      </svg>
+      <p data-i18n="closingText">Together for safer roads, everywhere.</p>
+    </footer>
+  </main>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>

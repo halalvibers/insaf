@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Report Submitted Successfully</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/driver-submitted.css" />
+  <script src="js/insaf-driver-a-persist.js" defer></script>
+  <script src="js/insaf-case-bridge.js" defer></script>
+  <script src="js/driver-submitted.js" defer></script>
+  <script src="js/insaf-agent-client.js" defer></script>
+</head> 
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="36" height="40" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#E7C98B" />
+            <path d="M23 61 Q31 40 53 26" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="7 6" />
+          </svg>
+        </div>
+        <span class="brand-name">INSAF</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-sub" data-i18n="brandSub">Road Accident Assistance</span>
+      </a>
+
+<nav
+  class="insaf-top-nav"
+  aria-label="Primary navigation"
+  data-insaf-nav
+  style="display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#ffffff;"
+>
+  <a href="index.html" data-nav-link="home" style="color:#ffffff;text-decoration:none;font-weight:600;">Home</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="about.html" data-nav-link="about" style="color:#ffffff;text-decoration:none;font-weight:600;">About</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="help.html" data-nav-link="help" style="color:#ffffff;text-decoration:none;font-weight:600;">Help</a>
+</nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M2 12h20" />
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+        </svg>
+        <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+        <span class="lang-sep">⌄</span>
+        <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="confirm-page">
+    <section class="confirm-shell" aria-labelledby="confirm-heading">
+      <!-- Left Status Column -->
+      <aside class="status-pane">
+        <div class="success-ring" aria-hidden="true">
+          <span>✓</span>
+        </div>
+
+        <h1 id="confirm-heading" data-i18n="title">Report Submitted Successfully!</h1>
+        <p class="status-sub" data-i18n="subtitle">Your accident report has been recorded in INSAF.</p>
+
+        <div class="case-box">
+          <div class="case-box-head">
+            <span aria-hidden="true">📄</span>
+            <span data-i18n="caseIdLabel">Accident Case ID</span>
+          </div>
+          <div class="case-id-row">
+            <strong id="submitted-case-id">INSAF-2026-DEMO</strong>
+            <button type="button" id="copy-case-btn" class="icon-copy-btn" aria-label="Copy Case ID">📋</button>
+          </div>
+          <div class="awaiting-pill">
+            <span class="pill-check" aria-hidden="true">✓</span>
+            <span id="status-pill-text" data-i18n="statusAwaiting">Status: Awaiting Review</span>
+          </div>
+          <p id="copy-case-feedback" class="copy-msg" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <div id="sim-disclosure" class="sim-disclosure" role="note">
+          <strong data-i18n="simTitle">SIMULATED DEMO – NOT REAL FILING</strong>
+          <span data-i18n="simDesc">Demonstration record only; no police or insurer dispatch occurred.</span>
+        </div>
+
+        <div class="cars-art" aria-hidden="true">
+          <svg id="case-cars-svg" viewBox="0 0 340 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="confCarBlue" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="100%" stop-color="#1d4ed8" />
+              </linearGradient>
+              <linearGradient id="confCarAmber" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fbbf24" />
+                <stop offset="100%" stop-color="#d97706" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="170" cy="92" rx="154" ry="8" fill="#041634" />
+            <line x1="22" y1="92" x2="318" y2="92" stroke="#1e3a5f" stroke-width="2" stroke-dasharray="10 8" />
+
+            <!-- Vehicle A (following, facing right) -->
+            <g transform="translate(14, 34)">
+              <path d="M10 43 L16 27 L44 24 L68 10 L114 10 L132 26 L144 31 L148 44 L138 50 L12 50 Z" fill="url(#confCarBlue)" stroke="#bae6fd" stroke-width="1.4" />
+              <path d="M72 14 L108 14 L121 26 L70 26 Z" fill="#091c38" />
+              <circle cx="38" cy="50" r="11" fill="#050d1c" stroke="#e2e8f0" stroke-width="2.4" />
+              <circle cx="122" cy="50" r="11" fill="#050d1c" stroke="#e2e8f0" stroke-width="2.4" />
+            </g>
+
+            <!-- Impact marker between same-direction vehicles -->
+            <path d="M178 46 L184 56 L195 53 L187 62 L196 69 L185 71 L187 81 L178 74 L170 81 L172 71 L161 69 L170 62 L162 53 L173 56 Z" fill="#fde047" />
+
+            <!-- Vehicle B (ahead, facing right) -->
+            <g transform="translate(178, 34)">
+              <path d="M10 43 L16 27 L44 24 L68 10 L114 10 L132 26 L144 31 L148 44 L138 50 L12 50 Z" fill="url(#confCarAmber)" stroke="#fef3c7" stroke-width="1.4" />
+              <path d="M72 14 L108 14 L121 26 L70 26 Z" fill="#091c38" />
+              <circle cx="38" cy="50" r="11" fill="#050d1c" stroke="#e2e8f0" stroke-width="2.4" />
+              <circle cx="122" cy="50" r="11" fill="#050d1c" stroke="#e2e8f0" stroke-width="2.4" />
+            </g>
+          </svg>
+        </div>
+      </aside>
+
+      <!-- Right Dashboard Grid -->
+      <div class="dashboard-pane">
+        <!-- Top Notice -->
+        <div class="notice-banner" role="note">
+          <span class="info-badge" aria-hidden="true">i</span>
+          <div>
+            <strong data-i18n="noticeTitle">Both drivers&rsquo; accounts and evidence have been organized for review.</strong>
+            <p data-i18n="noticeBody">INSAF will now organize the information for authorized human review.</p>
+          </div>
+        </div>
+
+        <div class="middle-grid">
+          <!-- Case Progress -->
+          <section class="panel-card" aria-labelledby="progress-heading">
+            <div class="panel-head">
+              <span class="head-icon" aria-hidden="true">📊</span>
+              <h2 id="progress-heading" data-i18n="progressTitle">Case Progress</h2>
+            </div>
+
+            <ol class="timeline">
+              <li class="tl-item is-done">
+                <span class="tl-dot" aria-hidden="true">✓</span>
+                <div>
+                  <strong data-i18n="tlDriverA">Driver A Submission</strong>
+                  <small id="tl-driver-a-meta">Completed</small>
+                </div>
+              </li>
+              <li id="tl-driver-b-item" class="tl-item is-pending">
+                <span id="tl-driver-b-dot" class="tl-dot" aria-hidden="true">•</span>
+                <div>
+                  <strong data-i18n="tlDriverB">Driver B Submission</strong>
+                  <small id="tl-driver-b-meta">Awaiting second driver</small>
+                </div>
+              </li>
+              <li id="tl-review-item" class="tl-item is-active">
+                <span id="tl-review-dot" class="tl-dot" aria-hidden="true">🕒</span>
+                <div>
+                  <strong id="tl-review-title" data-i18n="tlReview">Review in Progress</strong>
+                  <small id="tl-review-sub" data-i18n="tlReviewSub">By authorized team</small>
+                </div>
+              </li>
+            </ol>
+          </section>
+        </div>
+
+        <!-- Accident Responsibility Assessment + Agreement + Coordination -->
+        <section class="panel-card" aria-labelledby="resp-heading">
+          <div class="resp-head">
+            <div class="panel-head">
+              <span class="head-icon" aria-hidden="true">⚖️</span>
+              <div>
+                <h2 id="resp-heading" data-i18n="respTitle">Accident Responsibility Assessment</h2>
+                <p id="ai-summary-line" class="panel-sub">
+                  Preliminary estimate only — not a legal or court determination.
+                </p>
+              </div>
+            </div>
+            <div class="resp-head-actions">
+              <span id="assessment-status-pill" class="pending-pill" data-i18n="pendingHuman">Pending Human Review</span>
+              <button type="button" id="run-ai-btn" class="btn-mini-action">Run AI Evidence Analysis</button>
+            </div>
+          </div>
+
+          <div class="drivers-share-grid">
+            <div class="driver-share-card is-a">
+              <div class="avatar-row">
+                <span class="avatar is-a" aria-hidden="true">👤</span>
+                <div>
+                  <strong data-i18n="driverALabel">Driver A</strong>
+                  <span id="driver-a-name">—</span>
+                  <small id="driver-a-share-sub" class="share-sub-line">Repair share: Pending</small>
+                </div>
+              </div>
+              <div class="share-box is-a">
+                <strong id="driver-a-pct" data-i18n="pendingShare">Pending</strong>
+                <span data-i18n="respShareLabel">Responsibility Share</span>
+              </div>
+            </div>
+
+            <div class="driver-share-card is-b">
+              <div class="avatar-row">
+                <span class="avatar is-b" aria-hidden="true">👤</span>
+                <div>
+                  <strong data-i18n="driverBLabel">Driver B</strong>
+                  <span id="driver-b-name">Awaiting submission</span>
+                  <small id="driver-b-share-sub" class="share-sub-line">Repair share: Pending</small>
+                </div>
+              </div>
+              <div class="share-box is-b">
+                <strong id="driver-b-pct" data-i18n="pendingShare">Pending</strong>
+                <span data-i18n="respShareLabel">Responsibility Share</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="ai-findings-box" class="ai-findings-box" hidden>
+            <div class="findings-grid">
+              <div>
+                <strong>Evidence &amp; Contradictions</strong>
+                <ul id="ai-findings-list" class="findings-list"></ul>
+              </div>
+              <div>
+                <strong>Missing Items</strong>
+                <ul id="ai-missing-list" class="findings-list"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Two-Driver Agreement -->
+          <div class="agreement-box" aria-label="Driver Agreement">
+            <div class="agreement-head">
+              <strong>Driver Agreement</strong>
+              <span id="agreement-status-text" class="agreement-meta">
+                Approve to send the report to insurers for repair pricing &amp; tow dispatch, or decline to hand off to police/court.
+              </span>
+            </div>
+
+            <div class="agreement-grid">
+              <div class="agreement-col">
+                <div class="agreement-col-top">
+                  <span>Driver A Decision</span>
+                  <span id="agree-a-badge" class="decision-badge is-pending">PENDING</span>
+                </div>
+                <div class="agreement-btns">
+                  <button type="button" id="approve-a-btn" class="btn-approve">Approve</button>
+                  <button type="button" id="decline-a-btn" class="btn-decline">Decline (Police)</button>
+                </div>
+              </div>
+
+              <div class="agreement-col">
+                <div class="agreement-col-top">
+                  <span>Driver B Decision</span>
+                  <span id="agree-b-badge" class="decision-badge is-pending">PENDING</span>
+                </div>
+                <div class="agreement-btns">
+                  <button type="button" id="approve-b-btn" class="btn-approve">Approve</button>
+                  <button type="button" id="decline-b-btn" class="btn-decline">Decline (Police)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Insurance & Tow Coordination (Simulated Demo) -->
+          <div id="coordination-box" class="coordination-box" hidden>
+            <div class="coord-grid">
+              <div class="coord-item">
+                <span>Driver A Insurer</span>
+                <strong id="coord-ins-a">Not Started</strong>
+              </div>
+              <div class="coord-item">
+                <span>Driver B Insurer</span>
+                <strong id="coord-ins-b">Not Started</strong>
+              </div>
+              <div class="coord-item">
+                <span>Repair Pricing</span>
+                <strong id="coord-pricing">Pending</strong>
+              </div>
+              <div class="coord-item">
+                <span>Tow / Garage Dispatch</span>
+                <strong id="coord-tow">Standby</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dispute / Police Escalation Banner (Only visible after Decline) -->
+          <div id="dispute-box" class="dispute-box" hidden>
+            <div>
+              <strong id="dispute-title">Disputed – Escalated to Police &amp; Court Review</strong>
+              <p id="dispute-desc">AI mediation stopped. Both original accounts and the preliminary assessment remain preserved.</p>
+            </div>
+            <button type="button" id="call-police-btn" class="btn-police" hidden>Call Police Dialler</button>
+          </div>
+
+          <p class="resp-footnote">
+            <span class="info-mini" aria-hidden="true">i</span>
+            <span data-i18n="respFootnote">Final percentage will be determined after authorized review.</span>
+          </p>
+        </section>
+      </div>
+    </section>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-actions">
+      <button type="button" id="track-case-btn" class="btn-track">
+        <span class="track-arrow" aria-hidden="true">←</span>
+        <span>
+          <strong data-i18n="trackTitle">Track Your Case</strong>
+          <small data-i18n="trackSub">Check progress anytime</small>
+        </span>
+      </button>
+
+      <footer class="footer-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#2563EB" aria-hidden="true">
+          <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z" />
+        </svg>
+        <span data-i18n="footerNote">Your safety comes first. INSAF is here to help.</span>
+      </footer>
+
+      <a href="index.html" class="btn-home">
+        <span aria-hidden="true">🏠</span>
+        <span data-i18n="returnHome">Return to Home</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- Track Case Modal -->
+  <div id="track-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="track-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="track-modal-title" data-i18n="trackModalTitle">Case Tracker</h2>
+        <button type="button" id="track-close-btn" class="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <dl id="track-details" class="track-list"></dl>
+    </div>
+  </div>
+
+  <!-- Police Dialler Confirmation Modal -->
+  <div id="police-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="police-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="police-modal-title">Confirm Police Escalation</h2>
+        <button type="button" id="police-close-btn" class="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <p class="modal-link">
+        Case is now <strong>DISPUTED</strong>. Confirm before opening the phone dialler for your configured emergency contact:
+        <strong id="police-number-display">CONFIGURED_POLICE_NUMBER</strong>
+      </p>
+      <div class="modal-actions">
+        <button type="button" id="police-cancel-btn" class="btn-track">Cancel</button>
+        <a id="police-tel-link" href="tel:" class="btn-home">Confirm &amp; Dial Police</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

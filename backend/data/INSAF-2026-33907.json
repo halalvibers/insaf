@@ -1,0 +1,96 @@
+{
+  "case_id": "INSAF-2026-33907",
+  "created_at": "2026-12-27T07:04:17.890096+00:00",
+  "updated_at": "2026-12-29T06:29:12.419325+00:00",
+  "driver_a": {
+    "role": "driver_a",
+    "full_name": "kamizi elie",
+    "phone": "+250 781689296",
+    "email": null,
+    "plate_number": "D1234",
+    "insurer_name": "Emirates Insurance",
+    "policy_number": null,
+    "language": "en",
+    "location_text": null,
+    "statement": "I was moving and body commanding My car here are heated",
+    "evidence_count": 0,
+    "submitted_at": "2026-12-29T06:07:41.988056+00:00"
+  },
+  "driver_b": {
+    "role": "driver_b",
+    "full_name": "munene king",
+    "phone": "+250 781689209",
+    "email": null,
+    "plate_number": "J3234",
+    "insurer_name": "Emirates Insurance",
+    "policy_number": null,
+    "language": "en",
+    "location_text": null,
+    "statement": "yeah",
+    "evidence_count": 0,
+    "submitted_at": "2026-12-29T06:07:42.014582+00:00"
+  },
+  "status": "agreed_insurer_prep",
+  "driver_a_decision": "approve",
+  "driver_b_decision": "approve",
+  "last_analysis": {
+    "case_id": "INSAF-2026-33907",
+    "mode": "llm",
+    "non_binding": true,
+    "preliminary_split": {
+      "driver_a_pct": 50,
+      "driver_b_pct": 50
+    },
+    "confidence": "low",
+    "completeness": {
+      "driver_a_complete": false,
+      "driver_b_complete": false,
+      "missing_driver_a": [
+        "evidence_photos"
+      ],
+      "missing_driver_b": [
+        "evidence_photos"
+      ]
+    },
+    "contradictions": [
+      "Statements from both drivers lack coherent details regarding the incident."
+    ],
+    "agreements": [
+      "Both drivers provided minimal or unclear statements and no supporting evidence."
+    ],
+    "summary_en": "Insufficient evidence and extremely vague statements from both drivers make it impossible to determine the sequence of events or assign a preliminary fault estimate.",
+    "summary_ar": "الأدلة غير كافية والبيانات الغامضة للغاية من كلا السائقين تجعل من المستحيل تحديد تسلسل الأحداث أو تعيين تقدير مبدئي للخطأ.",
+    "rationale": "Both submissions are incomplete, lacking clear descriptive statements and photographic evidence necessary for a reliable preliminary assessment.",
+    "recommended_route": "insurer_coordination_prep"
+  },
+  "trace_log": [
+    {
+      "step": "pii_redaction",
+      "status": "ok",
+      "detail": "Redacted 4 sensitive fields before model call.",
+      "duration_ms": 0,
+      "timestamp": "2026-12-29T06:29:05.396065+00:00"
+    },
+    {
+      "step": "completeness_auditor",
+      "status": "warning",
+      "detail": "Missing A: ['evidence_photos']; Missing B: ['evidence_photos']",
+      "duration_ms": 0,
+      "timestamp": "2026-12-29T06:29:05.396113+00:00"
+    },
+    {
+      "step": "contradiction_extractor",
+      "status": "ok",
+      "detail": "Mode=llm; contradictions=1; agreements=1",
+      "duration_ms": 7022,
+      "timestamp": "2026-12-29T06:29:12.419006+00:00"
+    },
+    {
+      "step": "escalation_router",
+      "status": "ok",
+      "detail": "Recommended route: insurer_coordination_prep",
+      "duration_ms": 0,
+      "timestamp": "2026-12-29T06:29:12.419073+00:00"
+    }
+  ]
+}

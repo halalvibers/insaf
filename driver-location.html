@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Driver Location</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/driver-location.css" />
+  <script src="js/driver-location.js" defer></script>
+</head>
+<body>
+  <!-- Top Dark Navy Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="36" height="40" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="loc-nav-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="loc-nav-gold" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <g clip-path="url(#loc-nav-clip)">
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#loc-nav-gold)" />
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" fill-opacity="0.92" />
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              stroke-opacity="0.9"
+            />
+          </svg>
+        </div>
+        <span class="brand-name">INSAF</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-sub" data-i18n="brandSub">Road Accident Assistance</span>
+      </a>
+
+<nav
+  class="insaf-top-nav"
+  aria-label="Primary navigation"
+  data-insaf-nav
+  style="display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#ffffff;"
+>
+  <a href="index.html" data-nav-link="home" style="color:#ffffff;text-decoration:none;font-weight:600;">Home</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="about.html" data-nav-link="about" style="color:#ffffff;text-decoration:none;font-weight:600;">About</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="help.html" data-nav-link="help" style="color:#ffffff;text-decoration:none;font-weight:600;">Help</a>
+</nav>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M2 12h20" />
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+        </svg>
+        <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+        <span class="lang-sep">⌄</span>
+        <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="driver-page">
+    <!-- 6-Step Progress Stepper -->
+    <nav class="stepper" aria-label="Driver reporting progress">
+      <div class="step-item is-done" data-step="1">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step1">Safety Check</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-active" data-step="2" aria-current="step">
+        <span class="step-circle">2</span>
+        <span class="step-label" data-i18n="step2">Location</span>
+      </div>
+      <span class="step-line" aria-hidden="true"></span>
+      <div class="step-item" data-step="3">
+        <span class="step-circle">3</span>
+        <span class="step-label" data-i18n="step3">Report</span>
+      </div>
+      <span class="step-line" aria-hidden="true"></span>
+      <div class="step-item" data-step="4">
+        <span class="step-circle">4</span>
+        <span class="step-label" data-i18n="step4">Information</span>
+      </div>
+      <span class="step-line" aria-hidden="true"></span>
+      <div class="step-item" data-step="5">
+        <span class="step-circle">5</span>
+        <span class="step-label" data-i18n="step5">Evidence</span>
+      </div>
+      <span class="step-line" aria-hidden="true"></span>
+      <div class="step-item" data-step="6">
+        <span class="step-circle">6</span>
+        <span class="step-label" data-i18n="step6">Summary</span>
+      </div>
+    </nav>
+
+    <!-- Step 2 Card: Enable Location -->
+    <section class="location-card" aria-labelledby="location-heading">
+      <div class="media-pane">
+        <img
+          src="images/driver-location-pin.webp"
+          alt="Smartphone displaying a glowing blue map pin over city streets"
+          class="location-photo"
+          onerror="this.style.display='none';"
+        />
+        <div class="curve-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="content-pane">
+        <div class="heading-row">
+          <span class="pin-badge" aria-hidden="true">
+            <svg width="24" height="26" viewBox="0 0 24 26" fill="none">
+              <path d="M12 1.5C7.6 1.5 4 5.1 4 9.5C4 15.6 12 24.5 12 24.5C12 24.5 20 15.6 20 9.5C20 5.1 16.4 1.5 12 1.5Z" fill="#1D70FF" />
+              <circle cx="12" cy="9.5" r="3.4" fill="#FFFFFF" />
+            </svg>
+          </span>
+          <h1 id="location-heading" data-i18n="locTitle">Enable Location</h1>
+        </div>
+
+        <p class="location-copy" data-i18n="locCopy">
+          To help you and assist emergency services,<br />
+          please allow INSAF to <strong class="highlight-blue">access your location</strong>.
+        </p>
+
+        <div class="privacy-box">
+          <span class="privacy-shield" aria-hidden="true">
+            <svg width="28" height="30" viewBox="0 0 24 26" fill="none">
+              <path d="M12 1.5L22 5.5V13C22 19.2 17.6 23.4 12 25C6.4 23.4 2 19.2 2 13V5.5L12 1.5Z" fill="#1D70FF" />
+              <path d="M8.3 13.2L10.9 15.8L16.1 10.6" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <div class="privacy-text">
+            <strong data-i18n="privacyTitle">Your location will only be used to:</strong>
+            <ul>
+              <li data-i18n="privacyItem1">Find the accident location</li>
+              <li data-i18n="privacyItem2">Send help if needed</li>
+            </ul>
+          </div>
+        </div>
+
+        <button type="button" id="open-location-settings-btn" class="location-cta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21 3L3 10.5l7.5 3L13.5 21 21 3z" />
+          </svg>
+          <span data-i18n="openSettingsBtn">Open Location Settings</span>
+        </button>
+
+        <div class="or-divider" role="separator">
+          <span data-i18n="orText">OR</span>
+        </div>
+
+        <button
+          type="button"
+          id="toggle-manual-btn"
+          class="manual-trigger"
+          aria-expanded="false"
+          aria-controls="manual-location-panel"
+        >
+          <span class="manual-trigger-left">
+            <svg width="18" height="20" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true">
+              <path d="M12 1.5C7.6 1.5 4 5.1 4 9.5C4 15.6 12 24.5 12 24.5C12 24.5 20 15.6 20 9.5C20 5.1 16.4 1.5 12 1.5ZM12 12.8C10.2 12.8 8.7 11.3 8.7 9.5C8.7 7.7 10.2 6.2 12 6.2C13.8 6.2 15.3 7.7 15.3 9.5C15.3 11.3 13.8 12.8 12 12.8Z" />
+            </svg>
+            <span data-i18n="manualBtn">Enter Location Manually</span>
+          </span>
+          <svg class="chevron-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+
+        <!-- Expandable Manual Location Form -->
+        <div id="manual-location-panel" class="manual-panel" hidden>
+          <label for="manual-address-input" class="field-label" data-i18n="manualLabel">
+            Street, road, or landmark
+          </label>
+          <div class="manual-input-row">
+            <input
+              type="text"
+              id="manual-address-input"
+              class="text-input"
+              placeholder="e.g., KG 11 Ave near Nyagahinga, Kigali"
+              data-i18n-placeholder="manualPlaceholder"
+            />
+            <button type="button" id="save-manual-btn" class="btn-secondary" data-i18n="saveManual">
+              Use Location
+            </button>
+          </div>
+        </div>
+
+        <!-- Map Preview + Detected Location Summary -->
+        <div id="location-preview-card" class="map-preview-card" hidden>
+          <div class="map-preview-header">
+            <div>
+              <strong id="preview-source-label" data-i18n="detectedLabel">Detected Location</strong>
+              <p id="preview-coords-text" class="coords-text"></p>
+            </div>
+            <span class="verified-pill" data-i18n="verifiedPill">Ready</span>
+          </div>
+          <div class="map-frame-wrap">
+            <iframe
+              id="location-map-iframe"
+              title="Accident location map preview"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <div id="location-status" class="status-note" role="status" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <!-- Bottom Action Bar -->
+    <div class="bottom-actions">
+      <button type="button" id="location-back-btn" class="btn-back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5" />
+          <path d="m12 19-7-7 7-7" />
+        </svg>
+        <span data-i18n="btnBack">Back</span>
+      </button>
+
+      <button type="button" id="location-continue-btn" class="btn-continue" hidden>
+        <span data-i18n="btnContinue">Continue</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Footer Note -->
+    <footer class="footer-note">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#2563EB" aria-hidden="true">
+        <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z" />
+      </svg>
+      <span data-i18n="footerNote">Your safety comes first. INSAF is here to help.</span>
+    </footer>
+  </main>
+</body>
+</html>

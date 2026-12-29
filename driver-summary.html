@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Accident Summary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/driver-summary.css" />
+  <script src="js/insaf-driver-a-persist.js" defer></script>
+  <script src="js/driver-summary.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="36" height="40" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="sum-nav-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="sum-nav-gold" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <g clip-path="url(#sum-nav-clip)">
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#sum-nav-gold)" />
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" fill-opacity="0.92" />
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              stroke-opacity="0.9"
+            />
+          </svg>
+        </div>
+        <span class="brand-name">INSAF</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-sub" data-i18n="brandSub">Road Accident Assistance</span>
+      </a>
+
+      <nav
+  class="insaf-top-nav"
+  aria-label="Primary navigation"
+  data-insaf-nav
+  style="display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#ffffff;"
+>
+  <a href="index.html" data-nav-link="home" style="color:#ffffff;text-decoration:none;font-weight:600;">Home</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="about.html" data-nav-link="about" style="color:#ffffff;text-decoration:none;font-weight:600;">About</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="help.html" data-nav-link="help" style="color:#ffffff;text-decoration:none;font-weight:600;">Help</a>
+</nav>
+
+      <div class="topbar-actions">
+        <a href="tel:999" class="emergency-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1l-2.2 2.2z" />
+          </svg>
+          <span data-i18n="headerEmergency">999 Emergency</span>
+        </a>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M2 12h20" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+          <span class="lang-sep">⌄</span>
+          <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="driver-page">
+    <!-- 6-Step Progress Stepper -->
+    <nav class="stepper" aria-label="Driver reporting progress">
+      <div class="step-item is-done" data-step="1">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step1">Safety Check</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-done" data-step="2">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step2">Location</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-done" data-step="3">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step3">Report</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-done" data-step="4">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step4">Information</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-done" data-step="5">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step5">Evidence</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-active" data-step="6" aria-current="step">
+        <span class="step-circle">6</span>
+        <span class="step-label" data-i18n="step6">Summary</span>
+      </div>
+    </nav>
+
+    <section class="summary-shell" aria-labelledby="summary-heading">
+      <!-- Left Overview Column -->
+      <aside class="overview-pane">
+        <div class="hero-check" aria-hidden="true">✓</div>
+        <h1 id="summary-heading" data-i18n="summaryTitle">Accident Summary</h1>
+        <p class="overview-copy" data-i18n="summaryCopy">
+          Here is the information we&rsquo;ve collected. Please review and confirm before submitting.
+        </p>
+
+        <div class="case-card">
+          <div class="case-card-top">
+            <span class="case-label" data-i18n="caseIdLabel">Case ID</span>
+            <span id="report-status-pill" class="status-pill" data-i18n="statusDraft">Draft / Awaiting submission</span>
+          </div>
+          <div class="case-id-row">
+            <strong id="case-id-value" class="case-id-value">INSAF-2026-00000</strong>
+            <button type="button" id="copy-case-btn" class="btn-copy" data-i18n="copyCaseId">Copy</button>
+          </div>
+          <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <div id="mode-disclosure" class="mode-disclosure is-demo" role="note">
+          <strong id="mode-disclosure-title" data-i18n="demoDisclosureTitle">SIMULATED DEMO – NOT A POLICE OR INSURANCE FILING</strong>
+          <p id="mode-disclosure-copy" data-i18n="demoDisclosureCopy">
+            Confirming in Demo Mode simulates submission, generates a demo Case ID, and shows Driver B&rsquo;s QR invite.
+          </p>
+        </div>
+
+        <div class="neutral-ai-note">
+          <span class="shield-mini" aria-hidden="true">i</span>
+          <p data-i18n="neutralAiNote">
+            INSAF does not automatically assign fault. AI organizes evidence and flags inconsistencies for authorized human review.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Right Review Grid -->
+      <div class="review-pane">
+        <div class="top-cards-grid">
+          <!-- Driver Information -->
+          <section class="info-card" aria-labelledby="driver-info-heading">
+            <h2 id="driver-info-heading" data-i18n="driverInfoTitle">Driver Information</h2>
+            <dl class="kv-list">
+              <div><dt data-i18n="lblName">Full Name</dt><dd id="summary-driver-name">—</dd></div>
+              <div><dt data-i18n="lblPhone">Phone</dt><dd id="summary-driver-phone">—</dd></div>
+              <div><dt data-i18n="lblLicence">Licence No.</dt><dd id="summary-driver-licence">—</dd></div>
+            </dl>
+          </section>
+
+          <!-- Vehicle Information -->
+          <section class="info-card" aria-labelledby="vehicle-info-heading">
+            <h2 id="vehicle-info-heading" data-i18n="vehicleInfoTitle">Vehicle Information</h2>
+            <dl class="kv-list">
+              <div><dt data-i18n="lblReg">Registration</dt><dd id="summary-vehicle-reg">—</dd></div>
+              <div><dt data-i18n="lblInsurer">Insurance</dt><dd id="summary-vehicle-insurer">—</dd></div>
+              <div><dt data-i18n="lblPolicy">Policy No.</dt><dd id="summary-vehicle-policy">—</dd></div>
+            </dl>
+          </section>
+
+          <!-- Accident Location -->
+          <section class="info-card" aria-labelledby="location-info-heading">
+            <h2 id="location-info-heading" data-i18n="locationTitle">Accident Location</h2>
+            <p id="summary-location-text" class="location-text">—</p>
+            <div class="map-frame-wrap">
+              <iframe
+                id="summary-map-iframe"
+                title="Accident location preview"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </section>
+        </div>
+
+        <!-- Evidence Collected -->
+        <section class="info-card" aria-labelledby="evidence-info-heading">
+          <div class="card-head-row">
+            <h2 id="evidence-info-heading">
+              <span data-i18n="evidenceTitle">Evidence Collected</span>
+              <span id="summary-evidence-count" class="count-tag">7/7</span>
+            </h2>
+            <span id="summary-evidence-badge" class="source-badge is-demo">DEMO – NOT REAL EVIDENCE</span>
+          </div>
+
+          <div id="summary-photo-grid" class="photo-grid"></div>
+
+          <div id="summary-video-row" class="video-attachment-row">
+            <span class="video-badge" data-i18n="videoLabel">Optional Video:</span>
+            <span id="summary-video-value" data-i18n="noVideoAttached">None attached</span>
+          </div>
+        </section>
+
+        <!-- Editable Driver Statement -->
+        <section class="info-card" aria-labelledby="statement-info-heading">
+          <div class="card-head-row">
+            <h2 id="statement-info-heading" data-i18n="statementTitle">Driver&rsquo;s Statement</h2>
+            <span class="muted-hint" data-i18n="editableHint">Editable before submission</span>
+          </div>
+          <textarea
+            id="summary-statement-input"
+            class="statement-editor"
+            rows="3"
+            placeholder="Review or edit your statement from Step 3..."
+          ></textarea>
+        </section>
+      </div>
+    </section>
+
+    <div id="summary-status" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+    <!-- Bottom Action Bar -->
+    <div class="bottom-actions">
+      <button type="button" id="summary-back-btn" class="btn-back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5" />
+          <path d="m12 19-7-7 7-7" />
+        </svg>
+        <span data-i18n="btnBack">Back</span>
+      </button>
+
+      <button type="button" id="confirm-submit-btn" class="btn-submit">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12" />
+        </svg>
+        <span data-i18n="btnConfirmSubmit">Confirm &amp; Submit</span>
+      </button>
+    </div>
+
+    <footer class="footer-note">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#2563EB" aria-hidden="true">
+        <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z" />
+      </svg>
+      <span data-i18n="footerNote">Your safety comes first. INSAF is here to help.</span>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="summary-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div>
+          <span id="lightbox-badge" class="lightbox-badge">DEMO – NOT REAL EVIDENCE</span>
+          <h2 id="lightbox-title"></h2>
+        </div>
+        <button type="button" id="lightbox-close-btn" class="lightbox-close" aria-label="Close preview">✕</button>
+      </div>
+      <div class="lightbox-media-wrap">
+        <img id="lightbox-img" alt="" />
+      </div>
+      <p id="lightbox-meta" class="lightbox-meta"></p>
+    </div>
+  </div>
+</body>
+<script>
+  (() => {
+    const confirmBtn = Array.from(document.querySelectorAll("button, a")).find((el) =>
+      /confirm\s*&\s*submit/i.test(el.textContent || "")
+    );
+    if (!confirmBtn) return;
+
+    confirmBtn.addEventListener(
+      "click",
+      (e) => {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+
+        const caseText =
+          document.querySelector("[data-case-id], #case-id, #summary-case-id")?.textContent ||
+          document.body.innerText.match(/INSAF-\d{4}-[A-Z0-9-]+/i)?.[0] ||
+          sessionStorage.getItem("insafDraftCaseId") ||
+          localStorage.getItem("insafDraftCaseId") ||
+          `INSAF-2026-${Math.floor(10000 + Math.random() * 90000)}`;
+
+        const caseId = String(caseText).trim();
+
+        [`insafDriverB:${caseId}`, `insafWorkflow:${caseId}`, "insafDriverB:latest"].forEach((k) => {
+          try { localStorage.removeItem(k); } catch {}
+          try { sessionStorage.removeItem(k); } catch {}
+        });
+        try { sessionStorage.setItem("insafDraftCaseId", caseId); } catch {}
+        try { localStorage.setItem("insafDraftCaseId", caseId); } catch {}
+
+        window.location.href = `driver-qr.html?case=${encodeURIComponent(caseId)}`;
+      },
+      true
+    );
+  })();
+</script>
+</html>

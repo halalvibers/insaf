@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — About Insaf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/about.css" />
+</head>
+<body>
+  <!-- Top Navy Header -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="42" height="46" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="about-nav-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="about-nav-gold" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <g clip-path="url(#about-nav-clip)">
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#about-nav-gold)" />
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" opacity="0.92" />
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              opacity="0.9"
+            />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Insaf <span class="brand-ar">إنصاف</span></div>
+          <div class="brand-tagline" data-i18n="tagline">Justice. Fairness. Impartiality.</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/>
+          </svg>
+          <span data-i18n="navHome">Home</span>
+        </a>
+        <span class="nav-sep">|</span>
+        <a href="about.html" class="nav-link active" data-i18n="navAbout">About</a>
+        <span class="nav-sep">|</span>
+        <a href="help.html" class="nav-link" data-i18n="navHelp">Help</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-pill" role="group" aria-label="Language switcher">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+        </div>
+
+        <a href="#signin" class="signin-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+          </svg>
+          <span data-i18n="signIn">Sign In</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="about-page">
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <img
+          src="images/about-hero.webp"
+          alt=""
+          class="hero-banner-img"
+        />
+        <div class="hero-fade"></div>
+      </div>
+
+      <div class="hero-content">
+        <h1 class="hero-title" data-i18n="heroTitle">About Insaf</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">A Global AI-Powered Road Accident Response Platform</p>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Insaf is designed to make road accident response faster, safer, and fairer &mdash; for everyone, everywhere.
+        </p>
+        <span class="hero-accent-bar" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- 3-Column Bento Grid -->
+    <section class="bento-grid" aria-label="Mission, capabilities, and vision">
+      <!-- Left: Our Mission -->
+      <article class="bento-card mission-card">
+        <div class="card-heading">
+          <span class="heading-icon icon-navy" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="12" cy="12" r="9"/>
+              <circle cx="12" cy="12" r="5"/>
+              <circle cx="12" cy="12" r="1.8" fill="currentColor"/>
+            </svg>
+          </span>
+          <h2 data-i18n="missionTitle">Our Mission</h2>
+        </div>
+
+        <p class="mission-copy" data-i18n="missionCopy">
+          To empower people with intelligent tools that help them report accidents, access emergency assistance, and coordinate with relevant services &mdash; using the power of AI.
+        </p>
+
+        <div class="mission-rule" aria-hidden="true">
+          <span></span>
+        </div>
+
+        <blockquote class="mission-quote" data-i18n="missionQuote">
+          &ldquo;A safer world,<br/>one accident at a time.&rdquo;
+        </blockquote>
+
+        <svg class="mission-swoosh" viewBox="0 0 320 42" fill="none" aria-hidden="true">
+          <path d="M12 36 Q155 12 308 8" stroke="#1d4ed8" stroke-width="3.5" stroke-linecap="round" opacity="0.45"/>
+        </svg>
+      </article>
+
+      <!-- Center: What Insaf Offers -->
+      <article class="bento-card offers-card">
+        <div class="card-heading">
+          <span class="heading-icon icon-navy" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.7l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9L12 2.5z"/>
+            </svg>
+          </span>
+          <h2 data-i18n="offersTitle">What Insaf Offers</h2>
+        </div>
+
+        <div class="offers-grid">
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.9 6c-.2-.6-.8-1-1.4-1h-11c-.6 0-1.2.4-1.4 1L3 12v8c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-1h12v1c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-8l-2.1-6zM6.5 16c-.8 0-1.5-.7-1.5-1.5S5.7 13 6.5 13s1.5.7 1.5 1.5S7.3 16 6.5 16zm11 0c-.8 0-1.5-.7-1.5-1.5s.7-1.5 1.5-1.5 1.5.7 1.5 1.5-.7 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+            </svg>
+            <span data-i18n="offer1">Accident<br/>Reporting</span>
+          </div>
+
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm3 10.5h-2v2h-2v-2H9v-2h2v-2h2v2h2v2z"/>
+            </svg>
+            <span data-i18n="offer2">Emergency<br/>Assistance</span>
+          </div>
+
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/>
+            </svg>
+            <span data-i18n="offer3">Location<br/>Sharing</span>
+          </div>
+
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M9 4l-1.8 2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-3.2L15 4H9zm3 13c-2.2 0-4-1.8-4-4s1.8-4 4-4 4 1.8 4 4-1.8 4-4 4z"/>
+            </svg>
+            <span data-i18n="offer4">Evidence<br/>Collection</span>
+          </div>
+
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/>
+              <line x1="15.5" y1="15.5" x2="21" y2="21"/>
+            </svg>
+            <span data-i18n="offer5">AI Investigation<br/>Support</span>
+          </div>
+
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.2 14.9l-2.6-2.4 3.4-3.4 4.4 4.1c.6.6.6 1.5 0 2.1l-1.3 1.3c-.6.6-1.5.6-2.1 0l-1.8-1.7zM3.6 11.4l4.5-4.5c.8-.8 2.1-.8 2.9 0l1.1 1.1-4.8 4.8-2.6-1.4z"/>
+            </svg>
+            <span data-i18n="offer6">Insurance<br/>Coordination</span>
+          </div>
+
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z"/>
+            </svg>
+            <span data-i18n="offer7">Fair &amp; Impartial<br/>Process</span>
+          </div>
+
+          <div class="offer-tile">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"/>
+              <path d="M2.5 12h19"/>
+              <path d="M12 2.5a14.5 14.5 0 0 1 3.8 9.5 14.5 14.5 0 0 1-3.8 9.5 14.5 14.5 0 0 1-3.8-9.5 14.5 14.5 0 0 1 3.8-9.5z"/>
+            </svg>
+            <span data-i18n="offer8">Global<br/>Accessibility</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Right: Our Vision -->
+      <article class="bento-card vision-card">
+        <div class="card-heading">
+          <span class="heading-icon icon-navy" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"/>
+              <path d="M2.5 12h19"/>
+              <path d="M12 2.5a14.5 14.5 0 0 1 3.8 9.5 14.5 14.5 0 0 1-3.8 9.5 14.5 14.5 0 0 1-3.8-9.5 14.5 14.5 0 0 1 3.8-9.5z"/>
+            </svg>
+          </span>
+          <h2 data-i18n="visionTitle">Our Vision</h2>
+        </div>
+
+        <p class="vision-copy" data-i18n="visionCopy">
+          A world where road accidents are responded to quickly, accurately, and fairly &mdash; with the help of advanced AI, global collaboration, and a commitment to justice.
+        </p>
+
+        <div class="vision-globe-glow" aria-hidden="true">
+          <img
+            src="images/vision-earth.webp"
+            alt=""
+            class="vision-earth-img"
+          />
+        </div>
+      </article>
+    </section>
+
+    <!-- Bottom Trust Strip -->
+    <footer class="trust-bar" aria-label="Core principles">
+      <div class="trust-item">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="#0f3b7d" aria-hidden="true">
+          <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z"/>
+        </svg>
+        <div>
+          <div class="trust-title" data-i18n="trust1Title">Your Safety First</div>
+          <div class="trust-sub" data-i18n="trust1Sub">We prioritize your safety above all.</div>
+        </div>
+      </div>
+
+      <span class="trust-divider" aria-hidden="true"></span>
+
+      <div class="trust-item">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0f3b7d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="3" x2="12" y2="21"/>
+          <line x1="5" y1="7" x2="19" y2="7"/>
+          <path d="M5 7l-2.5 6h5L5 7z"/>
+          <path d="M19 7l-2.5 6h5L19 7z"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+        </svg>
+        <div>
+          <div class="trust-title" data-i18n="trust2Title">Justice for All</div>
+          <div class="trust-sub" data-i18n="trust2Sub">Fair and impartial support.</div>
+        </div>
+      </div>
+
+      <span class="trust-divider" aria-hidden="true"></span>
+
+      <div class="trust-item">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0f3b7d" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5"/>
+          <path d="M2.5 12h19"/>
+          <path d="M12 2.5a14.5 14.5 0 0 1 3.8 9.5 14.5 14.5 0 0 1-3.8 9.5 14.5 14.5 0 0 1-3.8-9.5 14.5 14.5 0 0 1 3.8-9.5z"/>
+        </svg>
+        <div>
+          <div class="trust-title" data-i18n="trust3Title">Worldwide Access</div>
+          <div class="trust-sub" data-i18n="trust3Sub">Helping people everywhere.</div>
+        </div>
+      </div>
+
+      <span class="trust-divider" aria-hidden="true"></span>
+
+      <div class="trust-item">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="#0f3b7d" aria-hidden="true">
+          <path d="M16.5 5.5c-1.5 0-2.8.8-3.5 2-.7-1.2-2-2-3.5-2C7 5.5 5 7.5 5 10c0 3.8 7 9.5 7 9.5s7-5.7 7-9.5c0-2.5-2-4.5-4.5-4.5z"/>
+        </svg>
+        <div>
+          <div class="trust-title" data-i18n="trust4Title">A Safer Tomorrow</div>
+          <div class="trust-sub" data-i18n="trust4Sub">Together for safer roads.</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/about.js"></script>
+</body>
+</html>

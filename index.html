@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Road Accident Assistance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Top Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="36" height="40" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="home-shield-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="home-gold-grad" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+
+            <!-- Outer White Shield Border -->
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+
+            <!-- Inner Clipped Shield Artwork -->
+            <g clip-path="url(#home-shield-clip)">
+              <!-- Base Teal Background -->
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+
+              <!-- Top-Left Desert / Horizon Gold Sweep -->
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#home-gold-grad)" />
+
+              <!-- Upper Left Dark Teal Sky Corner -->
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+
+              <!-- Subtle White Edge Highlight Along Road -->
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" opacity="0.92" />
+
+              <!-- Curving Dark Navy Highway -->
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+
+              <!-- Right Teal Curve Accent -->
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+
+              <!-- Dashed White Highway Center Lines -->
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+
+            <!-- Thin Inner White Rim -->
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              opacity="0.9"
+            />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">INSAF</h1>
+          <p class="brand-subtitle" data-i18n="brandSubtitle">إنصاف &bull; Road Accident Assistance</p>
+        </div>
+      </div>
+
+      <nav
+  class="insaf-top-nav"
+  aria-label="Primary navigation"
+  data-insaf-nav
+  style="display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#ffffff;"
+>
+  <a href="index.html" data-nav-link="home" style="color:#ffffff;text-decoration:none;font-weight:600;">Home</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="about.html" data-nav-link="about" style="color:#ffffff;text-decoration:none;font-weight:600;">About</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="help.html" data-nav-link="help" style="color:#ffffff;text-decoration:none;font-weight:600;">Help</a>
+</nav>
+ 
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <hr class="header-divider" />
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <section class="hero">
+        <h2 data-i18n="heroTitle">How can we help you today?</h2>
+        <p data-i18n="heroSubtitle">Please select your role in the accident.</p>
+      </section>
+
+      <!-- Role Selection Card -->
+      <section class="roles-card" aria-label="Select your role">
+        <!-- Driver -->
+        <a href="driver.html" class="role-item" data-role="driver">
+          <div class="role-icon icon-blue" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+              <circle cx="7" cy="17" r="2"/>
+              <path d="M9 17h6"/>
+              <circle cx="17" cy="17" r="2"/>
+            </svg>
+          </div>
+          <div class="role-info">
+            <h3 data-i18n="driverTitle">I am a Driver</h3>
+            <p data-i18n="driverDesc">I was driving a vehicle involved in the accident.</p>
+          </div>
+          <div class="role-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Victim -->
+        <a href="victim.html" class="role-item" data-role="victim">
+          <div class="role-icon icon-green" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+              <path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/>
+              <path d="m18 15-2-2"/>
+              <path d="m15 18-2-2"/>
+            </svg>
+          </div>
+          <div class="role-info">
+            <h3 data-i18n="victimTitle">I am a Victim</h3>
+            <p data-i18n="victimDesc">I was affected by the accident and need assistance.</p>
+          </div>
+          <div class="role-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Witness -->
+        <a href="witness.html" class="role-item" data-role="witness">
+          <div class="role-icon icon-amber" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </div>
+          <div class="role-info">
+            <h3 data-i18n="witnessTitle">I am a Witness</h3>
+            <p data-i18n="witnessDesc">I saw the accident or am reporting on behalf of someone.</p>
+          </div>
+          <div class="role-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m9 18 6-6-6-6"/>
+            </svg>
+          </div>
+        </a>
+      </section>
+
+      <!-- Emergency Assistance Banner -->
+      <a
+        id="emergency-dial-link"
+        href="tel:999"
+        class="emergency-card"
+        aria-label="Call 999 emergency assistance"
+      >
+        <div class="emergency-header">
+          <span class="emergency-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <circle cx="12" cy="12" r="4"/>
+              <path d="m4.93 4.93 4.24 4.24"/>
+              <path d="m14.83 14.83 4.24 4.24"/>
+              <path d="m14.83 9.17 4.24-4.24"/>
+              <path d="m9.17 14.83-4.24 4.24"/>
+            </svg>
+          </span>
+          <h3 data-i18n="emergencyTitle">Need emergency assistance?</h3>
+        </div>
+        <p data-i18n="emergencyDesc">
+          Access emergency guidance immediately, without completing the normal reporting process first.
+        </p>
+      </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p data-i18n="footerText">Your safety comes first. Insaf is here to help.</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Driver &amp; Vehicle Information</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/driver-info.css" />
+  <script src="js/driver-info.js" defer></script>
+  <script src="js/insaf-driver-a-persist.js" defer></script>
+</head>
+<body>
+  <!-- Top Dark Navy Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="36" height="40" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="info-nav-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="info-nav-gold" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <g clip-path="url(#info-nav-clip)">
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#info-nav-gold)" />
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" fill-opacity="0.92" />
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              stroke-opacity="0.9"
+            />
+          </svg>
+        </div>
+        <span class="brand-name">INSAF</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-sub" data-i18n="brandSub">Road Accident Assistance</span>
+      </a>
+
+<nav
+  class="insaf-top-nav"
+  aria-label="Primary navigation"
+  data-insaf-nav
+  style="display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:0 auto;color:#ffffff;"
+>
+  <a href="index.html" data-nav-link="home" style="color:#ffffff;text-decoration:none;font-weight:600;">Home</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="about.html" data-nav-link="about" style="color:#ffffff;text-decoration:none;font-weight:600;">About</a>
+  <span class="insaf-nav-sep" aria-hidden="true" style="color:rgba(255,255,255,0.65);">|</span>
+  <a href="help.html" data-nav-link="help" style="color:#ffffff;text-decoration:none;font-weight:600;">Help</a>
+</nav>
+
+      <div class="topbar-actions">
+        <a href="tel:999" class="emergency-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1l-2.2 2.2z" />
+          </svg>
+          <span data-i18n="headerEmergency">999 Emergency</span>
+        </a>
+
+
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M2 12h20" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+          <span class="lang-sep">⌄</span>
+          <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="driver-page">
+    <!-- 6-Step Progress Stepper -->
+    <nav class="stepper" aria-label="Driver reporting progress">
+      <div class="step-item is-done" data-step="1">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step1">Safety Check</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-done" data-step="2">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step2">Location</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-done" data-step="3">
+        <span class="step-circle" aria-hidden="true">✓</span>
+        <span class="step-label" data-i18n="step3">Report</span>
+      </div>
+      <span class="step-line is-done" aria-hidden="true"></span>
+      <div class="step-item is-active" data-step="4" aria-current="step">
+        <span class="step-circle">4</span>
+        <span class="step-label" data-i18n="step4">Information</span>
+      </div>
+      <span class="step-line" aria-hidden="true"></span>
+      <div class="step-item" data-step="5">
+        <span class="step-circle">5</span>
+        <span class="step-label" data-i18n="step5">Evidence</span>
+      </div>
+      <span class="step-line" aria-hidden="true"></span>
+      <div class="step-item" data-step="6">
+        <span class="step-circle">6</span>
+        <span class="step-label" data-i18n="step6">Summary</span>
+      </div>
+    </nav>
+
+    <!-- Main Split Card -->
+    <section class="info-card" aria-labelledby="info-heading">
+      <div class="media-pane">
+        <img
+          src="images/driver-info-clipboard.webp"
+          alt="Digital clipboard with car shield, key, and driver ID"
+          class="info-photo"
+          onerror="this.style.display='none';"
+        />
+        <div class="curve-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="content-pane">
+        <div class="heading-row">
+          <span class="id-badge" aria-hidden="true">🪪</span>
+          <div>
+            <h1 id="info-heading" data-i18n="infoTitle">Driver &amp; Vehicle Information</h1>
+            <p class="info-subtitle" data-i18n="infoSubtitle">Please provide your details and vehicle information.</p>
+          </div>
+        </div>
+
+        <form id="driver-info-form" class="two-col-form" novalidate>
+          <!-- Column 1: Driver Information -->
+          <fieldset class="col-panel">
+            <legend class="col-title">
+              <span aria-hidden="true">👤</span>
+              <span data-i18n="driverSection">Driver Information</span>
+            </legend>
+
+            <div class="field-group">
+              <label for="full-name" class="field-label">
+                <span data-i18n="fullNameLabel">Full Name</span> <span class="req">*</span>
+              </label>
+              <div class="input-shell">
+                <span class="input-icon" aria-hidden="true">👤</span>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  class="field-input"
+                  placeholder="Enter your full name"
+                  data-i18n-placeholder="fullNamePlaceholder"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="phone-number" class="field-label">
+                <span data-i18n="phoneLabel">Phone Number</span> <span class="req">*</span>
+              </label>
+              <div class="phone-shell">
+                <select id="country-code" name="countryCode" class="code-select" aria-label="Country calling code">
+                  <option value="+971" selected>🇦🇪 +971</option>
+                  <option value="+250">🇷🇼 +250</option>
+                  <option value="+966">🇸🇦 +966</option>
+                  <option value="+974">🇶🇦 +974</option>
+                  <option value="+20">🇪🇬 +20</option>
+                </select>
+                <input
+                  type="tel"
+                  id="phone-number"
+                  name="phoneNumber"
+                  class="field-input"
+                  placeholder="Enter your phone number"
+                  data-i18n-placeholder="phonePlaceholder"
+                  autocomplete="tel-national"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="license-number" class="field-label">
+                <span data-i18n="licenseLabel">Driver's License Number</span> <span class="req">*</span>
+              </label>
+              <div class="input-shell">
+                <span class="input-icon" aria-hidden="true">🪪</span>
+                <input
+                  type="text"
+                  id="license-number"
+                  name="licenseNumber"
+                  class="field-input"
+                  placeholder="Enter your license number"
+                  data-i18n-placeholder="licensePlaceholder"
+                  required
+                />
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Column 2: Vehicle Information -->
+          <fieldset class="col-panel">
+            <legend class="col-title">
+              <span aria-hidden="true">🚗</span>
+              <span data-i18n="vehicleSection">Vehicle Information</span>
+            </legend>
+
+            <div class="field-group">
+              <label for="plate-number" class="field-label">
+                <span data-i18n="plateLabel">Vehicle Registration Number</span> <span class="req">*</span>
+              </label>
+              <div class="input-shell">
+                <span class="input-icon" aria-hidden="true">🔢</span>
+                <input
+                  type="text"
+                  id="plate-number"
+                  name="plateNumber"
+                  class="field-input"
+                  placeholder="e.g., D 12345"
+                  data-i18n-placeholder="platePlaceholder"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="insurance-provider" class="field-label">
+                <span data-i18n="insuranceLabel">Insurance Provider</span> <span class="req">*</span>
+              </label>
+              <div class="input-shell">
+                <span class="input-icon" aria-hidden="true">🛡️</span>
+                <select id="insurance-provider" name="insuranceProvider" class="field-select" required>
+                  <option value="" data-i18n="insurancePlaceholder">Select your insurance provider</option>
+                  <option value="Emirates Insurance" data-i18n="insEmirates">Emirates Insurance</option>
+                  <option value="Oman Insurance (Sukoon)" data-i18n="insSukoon">Oman Insurance (Sukoon)</option>
+                  <option value="Abu Dhabi National Insurance (ADNIC)" data-i18n="insAdnic">ADNIC</option>
+                  <option value="AXA / Gig Gulf" data-i18n="insGig">Gig Gulf</option>
+                  <option value="Prime Insurance (Rwanda)" data-i18n="insPrime">Prime Insurance</option>
+                  <option value="SANLAM Rwanda" data-i18n="insSanlam">Sanlam</option>
+                  <option value="Other" data-i18n="insOther">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="policy-number" class="field-label">
+                <span data-i18n="policyLabel">Insurance Policy Number</span>
+                <span class="opt-tag" data-i18n="optionalTag">(Optional)</span>
+              </label>
+              <div class="input-shell">
+                <span class="input-icon" aria-hidden="true">📄</span>
+                <input
+                  type="text"
+                  id="policy-number"
+                  name="policyNumber"
+                  class="field-input"
+                  placeholder="Enter policy number"
+                  data-i18n-placeholder="policyPlaceholder"
+                />
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <!-- Privacy & Case ID Notice -->
+        <div class="privacy-banner">
+          <span class="info-icon" aria-hidden="true">i</span>
+          <div class="privacy-copy">
+            <p data-i18n="privacyNote">
+              Your information will be used only for the accident report and shared with authorized parties (e.g., police and insurance) to process the case.
+            </p>
+            <span class="case-id-pill">
+              <span data-i18n="caseLabel">Case ID:</span>
+              <strong id="case-id-display">INSAF-PENDING</strong>
+            </span>
+          </div>
+        </div>
+
+        <div id="info-status" class="status-note" role="alert" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <!-- Bottom Action Bar -->
+    <div class="bottom-actions">
+      <button type="button" id="info-back-btn" class="btn-back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5" />
+          <path d="m12 19-7-7 7-7" />
+        </svg>
+        <span data-i18n="btnBack">Back</span>
+      </button>
+
+      <button type="button" id="info-continue-btn" class="btn-continue">
+        <span data-i18n="btnContinue">Continue</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14" />
+          <path d="m12 5 7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Footer Note -->
+    <footer class="footer-note">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#2563EB" aria-hidden="true">
+        <path d="M12 2L4 5v6.1c0 5 3.4 9.7 8 10.9 4.6-1.2 8-5.9 8-10.9V5l-8-3zm-1.1 13.5l-3.5-3.5 1.4-1.4 2.1 2.1 4.2-4.2 1.4 1.4-5.6 5.6z" />
+      </svg>
+      <span data-i18n="footerNote">Your safety comes first. INSAF is here to help.</span>
+    </footer>
+  </main>
+</body>
+</html>

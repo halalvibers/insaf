@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSAF · إنصاف — Frequently Asked Questions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/faq.css" />
+</head>
+<body>
+  <!-- Sticky Top Navy Header -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="42" height="46" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="faq-nav-clip">
+                <path d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z" />
+              </clipPath>
+              <linearGradient id="faq-nav-gold" x1="10" y1="35" x2="42" y2="12" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#D4A75E" />
+                <stop offset="55%" stop-color="#E7C98B" />
+                <stop offset="100%" stop-color="#E5E7EB" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M32 2 L58 13 V35 C58 52 44.5 63 32 70 C19.5 63 6 52 6 35 V13 L32 2 Z"
+              fill="#0B3B70"
+              stroke="#FFFFFF"
+              stroke-width="2.6"
+              stroke-linejoin="round"
+            />
+            <g clip-path="url(#faq-nav-clip)">
+              <rect x="6" y="4" width="52" height="64" fill="#175D82" />
+              <path d="M6 18 L58 10 L58 26 L12 52 L6 46 Z" fill="url(#faq-nav-gold)" />
+              <path d="M6 4 L34 4 L6 24 Z" fill="#134E6F" />
+              <path d="M12 50 Q28 28 58 18 L58 23 Q30 33 15 54 Z" fill="#FFFFFF" opacity="0.92" />
+              <path d="M12 53 Q28 31 58 20 L58 46 Q42 54 32 68 L12 68 Z" fill="#07326C" />
+              <path d="M40 66 Q42 40 58 34 L58 68 Z" fill="#0B5E86" />
+              <path
+                d="M23 61 Q31 40 53 26"
+                stroke="#FFFFFF"
+                stroke-width="2.8"
+                stroke-linecap="round"
+                stroke-dasharray="7 6"
+              />
+            </g>
+            <path
+              d="M32 5 L55 15 V35 C55 50 43 60 32 66 C21 60 9 50 9 35 V15 L32 5 Z"
+              stroke="#FFFFFF"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+              opacity="0.9"
+            />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">Insaf <span class="brand-ar">إنصاف</span></div>
+          <div class="brand-tagline" data-i18n="tagline">Justice. Fairness. Impartiality.</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/>
+          </svg>
+          <span data-i18n="navHome">Home</span>
+        </a>
+        <span class="nav-sep">|</span>
+        <a href="about.html" class="nav-link" data-i18n="navAbout">About</a>
+        <span class="nav-sep">|</span>
+        <a href="help.html" class="nav-link active" data-i18n="navHelp">Help</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-pill" role="group" aria-label="Language switcher">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <button type="button" class="lang-btn" id="btn-ar" data-lang="ar">عربي</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn active" id="btn-en" data-lang="en">EN</button>
+        </div>
+
+        <a href="#signin" class="signin-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+          </svg>
+          <span data-i18n="signIn">Sign In</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="faq-page">
+    <!-- Hero Header -->
+    <section class="faq-hero">
+      <div class="hero-content">
+        <a href="help.html" class="back-link" data-i18n="backToHelp">&larr; Back to Help Center</a>
+        <h1 class="hero-title" data-i18n="heroTitle">Frequently Asked Questions</h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Find answers to common questions about Insaf, accident reporting, emergency assistance, location sharing and your privacy.
+        </p>
+
+        <div class="search-bar" role="search">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"/>
+          </svg>
+          <input
+            type="search"
+            id="faq-search-input"
+            class="search-input"
+            placeholder="Search questions... (e.g. location, AI, insurance, privacy)"
+            aria-label="Search frequently asked questions"
+          />
+          <button type="button" id="faq-clear-btn" class="clear-btn" hidden>Clear</button>
+        </div>
+
+        <div id="faq-search-status" class="search-status" role="status" aria-live="polite" hidden></div>
+      </div>
+    </section>
+
+    <!-- Category Filter Pills -->
+    <nav class="filter-bar" aria-label="FAQ categories">
+      <button type="button" class="filter-pill active" data-filter="all">All (23)</button>
+      <button type="button" class="filter-pill" data-filter="general">1. General</button>
+      <button type="button" class="filter-pill" data-filter="emergency">2. Emergency</button>
+      <button type="button" class="filter-pill" data-filter="location">3. Location</button>
+      <button type="button" class="filter-pill" data-filter="reporting">4. Reporting</button>
+      <button type="button" class="filter-pill" data-filter="ai">5. AI &amp; Investigation</button>
+      <button type="button" class="filter-pill" data-filter="privacy">6. Privacy &amp; Security</button>
+      <button type="button" class="filter-pill" data-filter="insurance">7. Insurance &amp; Updates</button>
+    </nav>
+
+    <!-- FAQ Sections -->
+    <div class="faq-container" id="faq-container">
+      <!-- 1. General Questions -->
+      <section class="faq-section" data-category="general">
+        <div class="section-header">
+          <span class="section-num">1</span>
+          <h2>General Questions</h2>
+        </div>
+
+        <div class="accordion-list">
+          <details class="faq-item" open>
+            <summary><span class="q-num">1.</span> What is Insaf?</summary>
+            <div class="faq-answer">
+              <p>Insaf is a global AI-powered road accident response platform designed to help drivers, victims and witnesses report road accidents, access emergency guidance, collect evidence and coordinate accident-related processes.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">2.</span> Who can use Insaf?</summary>
+            <div class="faq-answer">
+              <p>Anyone involved in or witnessing a road accident can use Insaf, including drivers, victims and witnesses.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">3.</span> Is Insaf available worldwide?</summary>
+            <div class="faq-answer">
+              <p>Insaf is designed for international use. Available services, emergency contacts and reporting procedures may vary depending on the country.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">4.</span> Does Insaf require an account?</summary>
+            <div class="faq-answer">
+              <p>Users should be able to access emergency guidance and begin eligible accident-reporting processes without being forced to create an account first.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 2. Emergency Assistance -->
+      <section class="faq-section" data-category="emergency">
+        <div class="section-header">
+          <span class="section-num">2</span>
+          <h2>Emergency Assistance</h2>
+        </div>
+
+        <div class="accordion-list">
+          <details class="faq-item">
+            <summary><span class="q-num">5.</span> What should I do if I am injured in an accident?</summary>
+            <div class="faq-answer">
+              <p>Prioritize your safety. Contact the appropriate local emergency service immediately if medical or other urgent assistance is required. Follow instructions from emergency professionals.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">6.</span> Can Insaf contact emergency services for me?</summary>
+            <div class="faq-answer">
+              <p>Insaf can provide emergency contact information and guidance. Direct emergency-service communication is available only where an officially authorized integration exists. Otherwise, users must contact the relevant service directly.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">7.</span> Does Insaf work if I cannot report the accident myself?</summary>
+            <div class="faq-answer">
+              <p>A witness or another person may use Insaf to initiate a report on behalf of someone who cannot use their phone.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 3. Location & Permissions -->
+      <section class="faq-section" data-category="location">
+        <div class="section-header">
+          <span class="section-num">3</span>
+          <h2>Location &amp; Permissions</h2>
+        </div>
+
+        <div class="accordion-list">
+          <details class="faq-item">
+            <summary><span class="q-num">8.</span> Why does Insaf request my location?</summary>
+            <div class="faq-answer">
+              <p>Location helps identify where an accident occurred and can support accurate reporting and emergency guidance.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">9.</span> What happens if I deny location permission?</summary>
+            <div class="faq-answer">
+              <p>You can still access available guidance. You may enable location permission in your device or browser settings, or enter the location manually.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">10.</span> Is my location shared automatically?</summary>
+            <div class="faq-answer">
+              <p>No. Insaf should explain when location is collected and request the necessary permission before sharing it with another party.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 4. Accident Reporting -->
+      <section class="faq-section" data-category="reporting">
+        <div class="section-header">
+          <span class="section-num">4</span>
+          <h2>Accident Reporting</h2>
+        </div>
+
+        <div class="accordion-list">
+          <details class="faq-item">
+            <summary><span class="q-num">11.</span> How do I report an accident?</summary>
+            <div class="faq-answer">
+              <p>Open Insaf, select your role as a driver, victim or witness, and follow the relevant reporting instructions.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">12.</span> Can two drivers submit separate statements?</summary>
+            <div class="faq-answer">
+              <p>Yes. Each driver can provide an independent statement so that the information can be reviewed fairly.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">13.</span> Can I upload accident photos or videos?</summary>
+            <div class="faq-answer">
+              <p>Yes. Where supported, you can submit relevant photos and videos as evidence. Only collect evidence when it is safe to do so.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">14.</span> Can I track my accident report?</summary>
+            <div class="faq-answer">
+              <p>Where case tracking is enabled, you can use your case reference to view available updates.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 5. AI & Investigation -->
+      <section class="faq-section" data-category="ai">
+        <div class="section-header">
+          <span class="section-num">5</span>
+          <h2>AI &amp; Investigation</h2>
+        </div>
+
+        <div class="accordion-list">
+          <details class="faq-item">
+            <summary><span class="q-num">15.</span> How does AI help with accident investigation?</summary>
+            <div class="faq-answer">
+              <p>Insaf uses AI to organize submitted information, analyze available evidence, identify relevant details and assist with preliminary assessments.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">16.</span> Does Insaf automatically decide who caused the accident?</summary>
+            <div class="faq-answer">
+              <p>No. AI-generated findings are preliminary and should not replace official investigations, professional assessments or legal decisions.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">17.</span> Can AI make mistakes?</summary>
+            <div class="faq-answer">
+              <p>Yes. AI may misunderstand information or produce inaccurate findings. Important results should be reviewed by qualified people.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 6. Privacy & Security -->
+      <section class="faq-section" data-category="privacy">
+        <div class="section-header">
+          <span class="section-num">6</span>
+          <h2>Privacy &amp; Security</h2>
+        </div>
+
+        <div class="accordion-list">
+          <details class="faq-item">
+            <summary><span class="q-num">18.</span> Is my personal information protected?</summary>
+            <div class="faq-answer">
+              <p>Insaf is designed to protect user information through security measures such as access controls, encryption and activity records.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">19.</span> Who can see my accident information?</summary>
+            <div class="faq-answer">
+              <p>Access should be restricted to authorized users and relevant parties according to their roles and applicable privacy requirements.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">20.</span> Can I submit a report on behalf of another person?</summary>
+            <div class="faq-answer">
+              <p>Yes, where the reporting process permits it. You should provide accurate information and clearly identify yourself as the reporting person.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 7. Insurance & Case Updates -->
+      <section class="faq-section" data-category="insurance">
+        <div class="section-header">
+          <span class="section-num">7</span>
+          <h2>Insurance &amp; Case Updates</h2>
+        </div>
+
+        <div class="accordion-list">
+          <details class="faq-item">
+            <summary><span class="q-num">21.</span> Can Insaf connect me with an insurance company?</summary>
+            <div class="faq-answer">
+              <p>Insaf is designed to support insurance coordination. Actual connections depend on available and officially authorized insurance integrations.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">22.</span> Does Insaf guarantee an insurance claim will be approved?</summary>
+            <div class="faq-answer">
+              <p>No. Insurance companies make their own decisions according to their policies and applicable regulations.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span class="q-num">23.</span> What if I notice incorrect information in my report?</summary>
+            <div class="faq-answer">
+              <p>Use the available correction or support process to request a review. Original statements and evidence records should remain traceable.</p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <!-- Still need help CTA -->
+    <section class="still-help-card" aria-label="Still need help">
+      <div class="still-help-content">
+        <div class="still-help-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 3a9 9 0 0 0-9 9v7c0 1.1.9 2 2 2h3v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h3c1.1 0 2-.9 2-2v-7a9 9 0 0 0-9-9z"/>
+          </svg>
+        </div>
+        <div>
+          <h2>Still need help?</h2>
+          <p>If you cannot find the answer you need, contact the Insaf support team through the Contact Support section.</p>
+        </div>
+      </div>
+      <a href="help.html#contact-support" class="support-btn">Contact Support &rarr;</a>
+    </section>
+  </main>
+
+  <script src="js/faq.js"></script>
+</body>
+</html>

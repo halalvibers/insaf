@@ -1,0 +1,313 @@
+:root {
+  --bg-navy: #071426;
+  --surface-dark: #0a192f;
+  --header-icon-bg: #1e2a3b;
+  --divider: rgba(255, 255, 255, 0.14);
+
+  --text-white: #ffffff;
+  --text-muted: #9eb0c7;
+  --text-dark: #0f172a;
+  --text-gray: #64748b;
+
+  --card-white: #ffffff;
+  --card-divider: #e5e7eb;
+
+  --blue-bg: #ebf3ff;
+  --blue-fg: #2563eb;
+
+  --green-bg: #e7f7ef;
+  --green-fg: #15803d;
+
+  --amber-bg: #fdf1e4;
+  --amber-fg: #a1520a;
+
+  --emergency-border: #ef6461;
+  --emergency-icon: #f06565;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-navy);
+  color: var(--text-white);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[dir="rtl"] body {
+  font-family: "Cairo", "Inter", sans-serif;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1120px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 20px 24px 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-icon {
+  width: 46px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: transparent;
+  color: var(--text-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+.brand-subtitle {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 2px;
+  transition: color 0.15s ease;
+}
+
+.lang-btn.active,
+.lang-btn:hover {
+  color: var(--text-white);
+  font-weight: 600;
+}
+
+.lang-divider {
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.header-divider {
+  border: none;
+  border-top: 1px solid var(--divider);
+  margin-bottom: 42px;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.hero h2 {
+  font-size: 1.95rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+/* Roles Card */
+.roles-card {
+  background-color: var(--card-white);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  margin-bottom: 18px;
+}
+
+.role-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.15s ease;
+}
+
+.role-item + .role-item {
+  border-top: 1px solid var(--card-divider);
+}
+
+.role-item:hover {
+  background-color: #f8fafc;
+}
+
+.role-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-blue {
+  background-color: var(--blue-bg);
+  color: var(--blue-fg);
+}
+
+.icon-green {
+  background-color: var(--green-bg);
+  color: var(--green-fg);
+}
+
+.icon-amber {
+  background-color: var(--amber-bg);
+  color: var(--amber-fg);
+}
+
+.role-info {
+  flex: 1;
+}
+
+.role-info h3 {
+  font-size: 1.075rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.role-info p {
+  font-size: 0.9rem;
+  color: var(--text-gray);
+}
+
+.role-arrow {
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  transition: transform 0.15s ease;
+}
+
+.role-item:hover .role-arrow {
+  transform: translateX(3px);
+}
+
+html[dir="rtl"] .role-arrow svg {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .role-item:hover .role-arrow {
+  transform: translateX(-3px);
+}
+
+/* Emergency Card */
+.emergency-card {
+  display: block;
+  text-decoration: none;
+  background-color: var(--surface-dark);
+  border: 1.25px solid var(--emergency-border);
+  border-radius: 12px;
+  padding: 20px 22px;
+  transition: background-color 0.15s ease;
+}
+
+.emergency-card:hover {
+  background-color: #0e2240;
+}
+
+.emergency-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.emergency-icon {
+  color: var(--emergency-icon);
+  display: flex;
+  align-items: center;
+}
+
+.emergency-header h3 {
+  font-size: 1.075rem;
+  font-weight: 700;
+  color: var(--text-white);
+}
+
+.emergency-card p {
+  font-size: 0.9rem;
+  color: #d6e0ec;
+  line-height: 1.45;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding-top: 28px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .page-wrapper {
+    padding: 16px 16px 24px;
+  }
+
+  .header-divider {
+    margin-bottom: 28px;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .role-item {
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .role-icon {
+    width: 44px;
+    height: 44px;
+  }
+}
